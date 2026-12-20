@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Items" format=3 uid="uid://cld8vjr5jo751"]
+
+[ext_resource type="Script" uid="uid://c3hruvwy2lxgo" path="res://items/items.gd" id="1_4ubqu"]
+
+[resource]
+script = ExtResource("1_4ubqu")
+id = &"quail_egg"
+name = "Quail Egg"
+metadata/_custom_type_script = "uid://c3hruvwy2lxgo"

@@ -1,2 +1,6 @@
 res://items/items.gd
 res://items/anima_prod/small_egg.tres
+res://items/anima_prod/large_egg.tres
+res://items/anima_prod/large_duck_egg.tres
+res://items/anima_prod/small_duck_egg.tres
+res://items/anima_prod/quail_egg.tres
