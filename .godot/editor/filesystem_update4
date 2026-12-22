@@ -1,3 +1,2 @@
-res://npcs/character.gd
 res://npcs/npc_data.gd
-res://npcs/npc.gd
+res://player/player.gd
